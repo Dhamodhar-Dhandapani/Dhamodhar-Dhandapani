@@ -139,21 +139,7 @@ Saranathan College of Engineering
 - NSS Committee Member from **2022 to 2024**
 - Turing Guild Member
 
----
 
-## GitHub Analytics
-
-<div align="center">
-
-![Dhamodhar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dhamodhar-Dhandapani&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dhamodhar-Dhandapani&layout=compact&theme=github_dark&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Dhamodhar-Dhandapani&theme=github-dark-blue&hide_border=true)
-
-</div>
-
----
 
 ## What I Am Looking For
 
