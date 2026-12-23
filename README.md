@@ -17,7 +17,7 @@ I build scalable, user-focused software across web, mobile, backend, machine lea
 
 ## About Me
 
-I am a dedicated Software Developer pursuing **B.E. (Hons) Computer Science and Engineering - Full Stack Development** at **Saranathan College of Engineering**, with a CGPA of **9.01**.
+I am a dedicated Software Developer pursuing **B.E. (Hons) Computer Science and Engineering - Full Stack Development** at **Saranathan College of Engineering**, with a CGPA of **9.05**.
 
 My work focuses on building practical, scalable applications that combine strong backend architecture with modern frontend experiences and intelligent AI-driven features. I enjoy solving real-world problems in domains like agriculture, healthcare, and intelligent automation.
 
