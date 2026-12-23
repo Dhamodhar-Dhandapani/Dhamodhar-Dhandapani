@@ -124,7 +124,7 @@ Designed and optimized data processing pipelines for agricultural imagery used t
 
 **B.E. (Hons) Computer Science and Engineering - Full Stack Development**  
 Saranathan College of Engineering  
-**CGPA:** 9.01  
+**CGPA:** 9.05  
 **Duration:** 2022 - 2026
 
 ---
